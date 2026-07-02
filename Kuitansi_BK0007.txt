@@ -1,0 +1,17 @@
+=========================================
+               ISEKAI HOTEL              
+=========================================
+ ID Booking    : BK0007
+ Nama Tamu     : Layla
+ Nomor Kamar   : S402
+ No Handphone  : 128920
+-----------------------------------------
+ Total Tagihan : Rp 500000
+ Uang Deposit  : Rp 100000
+ Sisa Tagihan  : Rp 400000
+ Jumlah Bayar  : Rp 500000
+ Kembalian     : Rp 100000
+ Metode Bayar  : Tunai
+=========================================
+      Terima Kasih Atas Kunjungan Anda   
+=========================================

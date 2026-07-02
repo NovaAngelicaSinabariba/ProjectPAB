@@ -1,0 +1,17 @@
+=========================================
+               ISEKAI HOTEL              
+=========================================
+ ID Booking    : BK0001
+ Nama Tamu     : nova
+ Nomor Kamar   : S102
+ No Handphone  : 0888
+-----------------------------------------
+ Total Tagihan : Rp 2000000
+ Uang Deposit  : Rp 100000
+ Sisa Tagihan  : Rp 1900000
+ Jumlah Bayar  : Rp 2000000
+ Kembalian     : Rp 100000
+ Metode Bayar  : Transfer Bank
+=========================================
+      Terima Kasih Atas Kunjungan Anda   
+=========================================
